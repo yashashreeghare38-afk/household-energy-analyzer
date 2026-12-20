@@ -1,0 +1,9 @@
+# name,watts,hoursPerDay,quantity
+Air Conditioner,1500,6,1
+Refrigerator,150,24,1
+Ceiling Fan,75,10,4
+LED Bulb,9,6,8
+Television,100,4,1
+Water Heater,2000,1,1
+Washing Machine,500,1,1
+Laptop,65,5,2

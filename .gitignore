@@ -1,0 +1,11 @@
+*.o
+build/
+*.exe
+energy_analyzer
+run_tests
+*.tmp
+*.log
+.vscode/
+
+nul
+test_report

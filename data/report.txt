@@ -1,0 +1,27 @@
+No  Appliance               Watts  Hrs/day  Qty  kWh/month   Share
+1   Air Conditioner        1500.0      6.0    1     270.00    6.6%
+2   Refrigerator            150.0     24.0    1     108.00    2.6%
+3   Ceiling Fan              75.0     10.0    4      90.00    2.2%
+4   LED Bulb                  9.0      6.0    8      12.96    0.3%
+5   Television              100.0      4.0    1      12.00    0.3%
+6   Water Heater           2000.0      1.0    1      60.00    1.5%
+7   Washing Machine         500.0      1.0    1      15.00    0.4%
+8   Laptop                   65.0      5.0    2      19.50    0.5%
+9   fan                    2444.0     12.0    4    3519.36   85.7%
+
+Monthly consumption : 4106.82 kWh (30-day month)
+Usage level         : Very high
+
+Slab (units)           Units     Rate     Charge
+0 - 100               100.00     3.50     350.00
+100 - 200             100.00     5.00     500.00
+200 - 400             200.00     7.00    1400.00
+above 400            3706.82     8.50   31507.97
+
+Energy charge       : Rs  33757.97
+Fixed charge        : Rs     50.00
+Electricity duty    : Rs   1687.90 (5.0%)
+Estimated bill      : Rs  35495.87
+
+Top consumer        : fan (3519.36 kWh, 85.7% of total)
+Saving tip          : using fan 10% less would save about Rs 3141.03
